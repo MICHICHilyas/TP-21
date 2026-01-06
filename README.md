@@ -127,7 +127,36 @@ Mono<Client> getClient(Long id);
 Flux<Voiture> getVoitures();
 ```
 
-## 👨‍💻 Auteur
+## � Captures d'écran
+
+### Eureka Dashboard
+![Eureka](image.png)
+
+### Services enregistrés
+![Services](image-1.png)
+
+### WebClient Configuration
+![WebClient Config](image-2.png)
+
+### Test API réactive
+![Reactive API](image-3.png)
+
+### Flux de données
+![Flux](image-4.png)
+
+### Mono response
+![Mono](image-5.png)
+
+### Performance comparison
+![Performance](image-6.png)
+
+### Architecture réactive
+![Architecture](image-7.png)
+
+### Logs asynchrones
+![Logs](image-8.png)
+
+## �👨‍💻 Auteur
 
 **Ilyas MICHICH**
 
